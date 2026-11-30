@@ -263,8 +263,8 @@ Pandemic-Intelligence-OS/
 **Archit Srivastava**  
 *Lead Data Architect & Software Engineer*
 
-* **GitHub:** [@ArchitSrivastava](https://github.com/ArchitSrivastava)
-* **LinkedIn:** [in/architsrivastava](https://linkedin.com/in/architsrivastava)
+GitHub:*[@ArchitSrivastava](https://github.com/srivastavaarchit)
+LinkedIn: [in/architsrivastava](https://linkedin.com/in/archit-srivastava-45b220267/)
 
 ---
 
